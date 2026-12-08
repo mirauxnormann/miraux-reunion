@@ -1952,3 +1952,10 @@ a { color: inherit; text-decoration: none; }
 /* Crédits des photos Wikimedia Commons */
 .photo-credits { flex-basis: 100%; font-size: .72rem !important; color: rgba(255,255,255,.35) !important; }
 .photo-credits a { text-decoration: underline; color: inherit !important; }
+
+/* ── ZONES D'INTERVENTION ── */
+.zones-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 1.5rem; }
+.zone-col h3 { font-size: 1rem; margin-bottom: .6rem; color: var(--dark); }
+.zone-col ul { list-style: none; display: grid; gap: .35rem; }
+.zone-col li { color: var(--gray); font-size: .9rem; }
+@media (max-width: 900px) { .zones-grid { grid-template-columns: repeat(2, 1fr); } }
