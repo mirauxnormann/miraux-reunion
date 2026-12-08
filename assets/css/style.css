@@ -1948,3 +1948,7 @@ a { color: inherit; text-decoration: none; }
   .presta-actions .btn { width: 100%; justify-content: center; }
 }
 .section-3d .toit3d-embed { margin-top: 0; }
+
+/* Crédits des photos Wikimedia Commons */
+.photo-credits { flex-basis: 100%; font-size: .72rem !important; color: rgba(255,255,255,.35) !important; }
+.photo-credits a { text-decoration: underline; color: inherit !important; }
