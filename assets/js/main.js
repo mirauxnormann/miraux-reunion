@@ -247,33 +247,21 @@ document.getElementById('contactForm')?.addEventListener('submit', function(e) {
     dotsEl.appendChild(d);
   });
 
-  // Le cadre prend le format de la photo affichée (verticale ou horizontale)
-  const carousel = track.parentElement;
-  function fitFrame() {
-    const img = cards[idx].querySelector('img');
-    if (!img.naturalWidth) return;
-    const ratio = img.naturalWidth / img.naturalHeight;
-    const maxW  = Math.min(680, carousel.parentElement.clientWidth);
-    const maxH  = window.innerHeight * 0.75;
-    const w = Math.min(maxW, maxH * ratio);
-    carousel.style.aspectRatio = 'auto';
-    carousel.style.width  = `${w}px`;
-    carousel.style.height = `${w / ratio}px`;
-  }
-  cards.forEach((card, i) => {
+  // Cadre de taille fixe (CSS) : la page ne bouge plus quand la photo change.
+  // Chaque photo est affichée en entier sur un fond flou tiré d'elle-même.
+  cards.forEach(card => {
     const img = card.querySelector('img');
-    img.loading = 'eager';
-    img.addEventListener('load', () => { if (i === idx) fitFrame(); });
+    const bg = document.createElement('div');
+    bg.className = 'chantier-card-bg';
+    bg.style.backgroundImage = `url("${img.getAttribute('src')}")`;
+    card.insertBefore(bg, img);
   });
-  window.addEventListener('resize', fitFrame);
 
   function goTo(n) {
     idx = (n + total) % total;
     track.style.transform = `translateX(-${idx * 100}%)`;
     dotsEl.querySelectorAll('.chantier-dot').forEach((d, i) => d.classList.toggle('active', i === idx));
-    fitFrame();
   }
-  fitFrame();
 
   prev.addEventListener('click', () => goTo(idx - 1));
   next.addEventListener('click', () => goTo(idx + 1));
@@ -315,13 +303,3 @@ document.querySelectorAll('a[href^="#"]').forEach(a => {
     window.scrollTo({ top: target.offsetTop - offset, behavior: 'smooth' });
   });
 });
-
-/* ── URGENCE FAB HIDE ON CONTACT ─────────────────────────────────────────── */
-const fab = document.getElementById('urgenceFab');
-if (fab) {
-  const contactSection = document.getElementById('contact');
-  new IntersectionObserver(([e]) => {
-    fab.style.opacity = e.isIntersecting ? '0' : '1';
-    fab.style.pointerEvents = e.isIntersecting ? 'none' : 'auto';
-  }).observe(contactSection);
-}
