@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://miraux-reunion.pages.dev/sitemap.xml
+Sitemap: https://miraux-couvreur.re/sitemap.xml

@@ -9,14 +9,14 @@
 
 ## Prestations
 
-- [Couverture bac acier](https://miraux-reunion.pages.dev/prestations/couverture-bac-acier): pose et remplacement de toitures en bac acier, fixations adaptées aux cyclones
-- [Réfection complète](https://miraux-reunion.pages.dev/prestations/renovation-toiture): dépose, charpente, toiture neuve
-- [Peinture anti-UV](https://miraux-reunion.pages.dev/prestations/peinture-anti-uv): peinture claire réfléchissante, toiture moins chaude
-- [Traitement anti-rouille](https://miraux-reunion.pages.dev/prestations/traitement-anti-rouille): décapage, primaire antirouille, peinture
-- [Contrôle des tire-fonds](https://miraux-reunion.pages.dev/prestations/controle-tire-fonds): vérification et remplacement des fixations avant la saison cyclonique
-- [Zinguerie et étanchéité](https://miraux-reunion.pages.dev/prestations/zinguerie-etancheite): faîtages, gouttières, solins, recherche de fuites
-- [Peinture tuiles et tôle tuile](https://miraux-reunion.pages.dev/prestations/peinture-tuiles): nettoyage, sous-couche, mise en couleur
-- [Urgences après cyclone](https://miraux-reunion.pages.dev/prestations/urgence-cyclone): mise hors d'eau, bâchage, réparation
+- [Couverture bac acier](https://miraux-couvreur.re/prestations/couverture-bac-acier): pose et remplacement de toitures en bac acier, fixations adaptées aux cyclones
+- [Réfection complète](https://miraux-couvreur.re/prestations/renovation-toiture): dépose, charpente, toiture neuve
+- [Peinture anti-UV](https://miraux-couvreur.re/prestations/peinture-anti-uv): peinture claire réfléchissante, toiture moins chaude
+- [Traitement anti-rouille](https://miraux-couvreur.re/prestations/traitement-anti-rouille): décapage, primaire antirouille, peinture
+- [Contrôle des tire-fonds](https://miraux-couvreur.re/prestations/controle-tire-fonds): vérification et remplacement des fixations avant la saison cyclonique
+- [Zinguerie et étanchéité](https://miraux-couvreur.re/prestations/zinguerie-etancheite): faîtages, gouttières, solins, recherche de fuites
+- [Peinture tuiles et tôle tuile](https://miraux-couvreur.re/prestations/peinture-tuiles): nettoyage, sous-couche, mise en couleur
+- [Urgences après cyclone](https://miraux-couvreur.re/prestations/urgence-cyclone): mise hors d'eau, bâchage, réparation
 
 ## Zones desservies
 
